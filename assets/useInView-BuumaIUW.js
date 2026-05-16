@@ -1,0 +1,1 @@
+import{h as e,u as t}from"./portfolioData-CR3vT5Vd.js";var n=e(t(),1);function r(e=.12){let t=(0,n.useRef)(null),[r,i]=(0,n.useState)(!1);return(0,n.useEffect)(()=>{let n=new IntersectionObserver(([e])=>{e.isIntersecting&&(i(!0),n.disconnect())},{threshold:e});return t.current&&n.observe(t.current),()=>n.disconnect()},[e]),{ref:t,inView:r}}export{r as t};
